@@ -1,4 +1,3 @@
-# PlugAndPlay-4Inputs
 # PlugAndPlay: Input module with 4 screw terminals
 This is the repository with the files for PlugAndPlay input module with 4 screw terminals
 
