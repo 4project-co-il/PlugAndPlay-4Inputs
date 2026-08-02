@@ -1,10 +1,10 @@
 (footprint "PogoPinsPads_1x04_P2.5mm"
-	(version 20240108)
+	(version 20241229)
 	(generator "pcbnew")
-	(generator_version "8.0")
+	(generator_version "9.0")
 	(layer "F.Cu")
-	(descr "Through hole straight socket strip, 1x04, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
-	(tags "Through hole socket strip THT 1x04 2.54mm single row")
+	(descr "Pogo Pins Pads 1x04 P2.5mm, single row")
+	(tags "Pogo Pins Pads 1x04 P2.5mm")
 	(property "Reference" "J4"
 		(at 0 -2.77 180)
 		(layer "F.SilkS")
@@ -23,19 +23,6 @@
 		(effects
 			(font
 				(size 1 1)
-				(thickness 0.15)
-			)
-		)
-	)
-	(property "Footprint" "PogoPinsPads_1x04_P2.5mm"
-		(at 0 0 0)
-		(unlocked yes)
-		(layer "F.Fab")
-		(hide yes)
-		(uuid "32c9dadb-f1bf-4b7e-b761-19d5497e384a")
-		(effects
-			(font
-				(size 1.27 1.27)
 				(thickness 0.15)
 			)
 		)
@@ -92,7 +79,7 @@
 			)
 		)
 	)
-	(attr through_hole)
+	(attr smd)
 	(fp_line
 		(start -1.33 1.27)
 		(end -1.33 8.95)
@@ -244,7 +231,7 @@
 		(uuid "99654308-a9ef-411a-b340-9f1d3226ea85")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 3.81 -90)
+		(at 0 3.81 270)
 		(layer "F.Fab")
 		(uuid "333c49ad-0dd6-4a13-a958-064d28e35b62")
 		(effects
@@ -257,28 +244,30 @@
 	(pad "1" smd circle
 		(at 0 0)
 		(size 1.7 1.7)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "b7c19b80-eced-4c60-995b-ede04564b56d")
 	)
 	(pad "2" smd circle
 		(at 0 2.5)
 		(size 1.7 1.7)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "d9a3fd85-8af5-413d-9d09-1cabea4b4e35")
 	)
 	(pad "3" smd circle
 		(at 0 5)
 		(size 1.7 1.7)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "4c9ab811-9171-4e5b-a181-fc05dc01786b")
 	)
 	(pad "4" smd circle
 		(at 0 7.5)
 		(size 1.7 1.7)
-		(layers "F.Cu" "F.Paste" "F.Mask")
+		(layers "F.Cu" "F.Mask" "F.Paste")
 		(uuid "05598449-fd2c-427e-93ca-d71d5c0ebb4a")
 	)
+	(embedded_fonts no)
 	(model "${KICAD8_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x04_P2.54mm_Vertical.wrl"
+		(hide yes)
 		(offset
 			(xyz 0 0 0)
 		)
