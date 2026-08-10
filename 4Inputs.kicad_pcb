@@ -129,7 +129,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -183,7 +183,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/00b7f4fb-65cd-43dc-a562-90fd10c05390")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -358,7 +358,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -425,7 +425,7 @@
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/d8c7e29e-5aa6-4b7e-ad80-873a94b2ee95")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -716,7 +716,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -770,7 +770,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/ae8687a4-03a0-4461-b431-4d88ad73685e")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -945,7 +945,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -997,7 +997,7 @@
 		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/6cee3695-f54a-420d-8a5b-af7b951c36fe")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr through_hole)
 		(fp_line
@@ -1472,7 +1472,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1526,7 +1526,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/23a332a7-b8b2-4044-a78e-3fefd1354b50")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -1701,7 +1701,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1753,7 +1753,7 @@
 		)
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/ac273b99-1ffb-4e1b-9e70-c3088b7d2ca0")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr through_hole)
 		(fp_line
@@ -2228,7 +2228,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2295,7 +2295,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/b28b745d-ebf0-4080-a6d1-e3d3b4551b56")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -2458,7 +2458,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2K"
+		(property "Value" "4.7K"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2470,7 +2470,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2524,7 +2524,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/2d211706-10ca-4b3a-8ac6-490d8d37f7ed")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -2699,7 +2699,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2753,7 +2753,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/ec5c8a08-05a0-4605-9b55-0ac1d0f48b02")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -2928,7 +2928,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2982,7 +2982,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/84f9d75c-4f66-473e-bcdb-5d5a76b4ab51")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -3157,7 +3157,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3211,7 +3211,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/7bd1df73-dd56-420d-954c-9f0a497c8f39")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -3386,7 +3386,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3440,7 +3440,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/0f97d92e-c51f-442f-9ed1-3ae3fbfa144a")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -3704,7 +3704,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2K"
+		(property "Value" "4.7K"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3716,7 +3716,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3770,7 +3770,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/ca18e5fc-6aae-4926-83c8-4d39900bd61e")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -3945,7 +3945,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3999,7 +3999,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/a8859335-a12c-4f7a-90ff-66ddd45a21db")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -4174,7 +4174,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4228,7 +4228,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/7902f038-d830-44d8-9938-8e1cad1926e3")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -4504,7 +4504,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4558,7 +4558,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/59f97c9a-ed80-49ef-9887-c6ceee6de83d")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -4798,7 +4798,7 @@
 		)
 		(property ki_fp_filters "SOIC*3.9x4.9mm*P1.27mm*")
 		(path "/ce81a4a9-0517-426b-8164-548cf3e16473")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -5279,7 +5279,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5333,7 +5333,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/608dec27-88c7-44f0-9527-2f0b4c48d296")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -5508,7 +5508,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5562,7 +5562,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/aef8e039-093a-46d0-b35c-3dd5d3f9d150")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -5737,7 +5737,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5791,7 +5791,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/2df4a4e1-43d0-4f65-8225-d467fe5545dc")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -6067,7 +6067,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6121,7 +6121,7 @@
 		)
 		(property ki_fp_filters "C_*")
 		(path "/d663f33e-fca6-42f2-961f-d7f09c439e30")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -6348,7 +6348,7 @@
 		)
 		(property ki_fp_filters "TSSOP16_PW_TEX TSSOP16_PW_TEX-M TSSOP16_PW_TEX-L")
 		(path "/3a8f1513-81c6-4699-82c9-e0e53117242e")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -6808,7 +6808,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6862,7 +6862,7 @@
 		)
 		(property ki_fp_filters "R_*")
 		(path "/adba8719-e7cf-4b3d-9f29-dbccd92445d4")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr smd)
 		(fp_line
@@ -7039,7 +7039,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -7097,7 +7097,7 @@
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/3daa1ebc-5e7a-4c40-8e38-1d7f1cff3d61")
-		(sheetname "Root")
+		(sheetname "/")
 		(sheetfile "4Inputs.kicad_sch")
 		(attr through_hole)
 		(fp_line
